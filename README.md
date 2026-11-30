@@ -2,7 +2,7 @@
 
 A single-page app where you can enter your OpenAI API key, upload a PDF and ask questions about it. Answers are generated with a Retrieval-Augmented Generation (RAG) pipeline built on LangChain, so the model only answers from the content of your PDF.
 
-Live Link: https://react-LLM-PDF-Reader.web.app/
+Live Link: https://llm-pdf-reader-langchain.web.app/
 
 ## How It Works
 
