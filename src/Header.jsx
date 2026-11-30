@@ -15,7 +15,7 @@ const Header = () => {
       </div>
       <div className="w-2/4 text-center">{pdfName}</div>
       <a
-        href="https://github.com/TasnimAnas/PDF-Reader"
+        href="https://github.com/ShrutiDebnath/LLM-PDF-Reader"
         target="_blank"
         className="hidden"
       >
@@ -27,7 +27,7 @@ const Header = () => {
       <Navbar.Toggle className="border md:hidden" />
       <Navbar.Collapse>
         <a
-          href="https://github.com/TasnimAnas/PDF-Reader"
+          href="https://github.com/ShrutiDebnath/LLM-PDF-Reader"
           target="_blank"
           className="flex items-center cursor-pointer hover:bg-slate-200 p-2"
         >

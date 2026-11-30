@@ -1,5 +1,5 @@
 {
   "projects": {
-    "default": "react-pdf-reader"
+    "default": "llm-pdf-reader-langchain"
   }
 }
